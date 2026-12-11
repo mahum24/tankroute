@@ -1,0 +1,431 @@
+{
+  "benchmark": {
+    "citation": "Archetti, C., Bertazzi, L., Laporte, G. and Speranza, M.G. multi-vehicle inventory-routing instances, distributed through the instance library of Leandro C. Coelho at leandro-coelho.com/instances/inventory-routing/.",
+    "families": [
+      "highcost_H3",
+      "highcost_H6",
+      "lowcost_H3",
+      "lowcost_H6"
+    ],
+    "instances_available": 160,
+    "instances_used": 32,
+    "fleets": [
+      2,
+      3
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "budget_rule": "max(5 s, customers / 5) per search, identical for every method"
+  },
+  "methods": {
+    "instances_paired": 64,
+    "mean_gap": {
+      "anneal": 12.41063468534208,
+      "greedy": 51.1463990373186,
+      "hyper": 15.157921115953778
+    },
+    "median_gap": {
+      "anneal": 11.134991331444489,
+      "greedy": 37.46658305009589,
+      "hyper": 13.333508441769787
+    },
+    "best_gap": {
+      "anneal": 0.0,
+      "greedy": 7.258428636716521,
+      "hyper": 3.3076632248703817
+    },
+    "worst_gap": {
+      "anneal": 30.38418724829638,
+      "greedy": 117.5731485518442,
+      "hyper": 38.2694631915063
+    },
+    "wins": {
+      "anneal": 45,
+      "greedy": 0,
+      "hyper": 19
+    },
+    "matched_or_beat_published": {
+      "anneal": 2,
+      "greedy": 0,
+      "hyper": 0
+    },
+    "friedman": {
+      "statistic": 101.27843137254902,
+      "p_value": 1.0178131545616137e-22,
+      "methods_differ": true
+    },
+    "pairwise": [
+      {
+        "a": "anneal",
+        "b": "greedy",
+        "p_value": 3.5254980732707397e-12,
+        "median_difference": -29.74892124493214,
+        "lower_gap": "anneal",
+        "holm_p_value": 1.0576494219812219e-11,
+        "significant": true
+      },
+      {
+        "a": "anneal",
+        "b": "hyper",
+        "p_value": 3.148769008761386e-05,
+        "median_difference": -1.981164819115632,
+        "lower_gap": "anneal",
+        "holm_p_value": 3.148769008761386e-05,
+        "significant": true
+      },
+      {
+        "a": "greedy",
+        "b": "hyper",
+        "p_value": 3.5254980732707397e-12,
+        "median_difference": 27.712070557795258,
+        "lower_gap": "hyper",
+        "holm_p_value": 1.0576494219812219e-11,
+        "significant": true
+      }
+    ],
+    "by_size": {
+      "5": {
+        "anneal": 4.689367206517664,
+        "greedy": 19.575068670158185,
+        "hyper": 8.56448405957532
+      },
+      "10": {
+        "anneal": 12.186397479463999,
+        "greedy": 40.72556146761084,
+        "hyper": 15.451213846958368
+      },
+      "15": {
+        "anneal": 10.499246088043778,
+        "greedy": 50.61728266149918,
+        "hyper": 13.647175544765034
+      },
+      "20": {
+        "anneal": 14.821540439056598,
+        "greedy": 52.830899692256374,
+        "hyper": 17.843136489240607
+      },
+      "25": {
+        "anneal": 16.24932236912395,
+        "greedy": 62.001902584380446,
+        "hyper": 18.90896073337715
+      },
+      "30": {
+        "anneal": 14.32112361743957,
+        "greedy": 54.190544034548935,
+        "hyper": 15.043645566146735
+      },
+      "35": {
+        "anneal": 9.492735719758665,
+        "greedy": 65.44964620952797,
+        "hyper": 13.042948164440013
+      },
+      "40": {
+        "anneal": 17.993169101509174,
+        "greedy": 64.30259837512436,
+        "hyper": 24.214225741134562
+      },
+      "45": {
+        "anneal": 13.015016379885058,
+        "greedy": 68.55577245624204,
+        "hyper": 15.760384563464257
+      },
+      "50": {
+        "anneal": 12.535239365029266,
+        "greedy": 60.15184933529531,
+        "hyper": 10.591946906095195
+      }
+    },
+    "by_family": {
+      "highcost_H3": {
+        "anneal": 6.542778529252563,
+        "greedy": 32.28227328958982,
+        "hyper": 8.83225884876968
+      },
+      "highcost_H6": {
+        "anneal": 10.364241287180462,
+        "greedy": 25.310320076126924,
+        "hyper": 9.975195473993363
+      },
+      "lowcost_H3": {
+        "anneal": 16.053606090307103,
+        "greedy": 86.23556748717525,
+        "hyper": 22.18618014517094
+      },
+      "lowcost_H6": {
+        "anneal": 18.165169335377858,
+        "greedy": 49.94074016163051,
+        "hyper": 19.16965215452575
+      }
+    }
+  },
+  "equal_evaluations": {
+    "budget": 20000,
+    "instances_paired": 24,
+    "mean_gap": {
+      "anneal": 13.78902716423849,
+      "hyper": 15.85541598635839
+    },
+    "median_gap": {
+      "anneal": 13.005037113650808,
+      "hyper": 13.633946792838987
+    },
+    "best_gap": {
+      "anneal": 3.9946677224672946,
+      "hyper": 5.420633260779187
+    },
+    "worst_gap": {
+      "anneal": 28.1927019133373,
+      "hyper": 29.34517108910857
+    },
+    "wins": {
+      "anneal": 17,
+      "hyper": 7
+    },
+    "matched_or_beat_published": {
+      "anneal": 0,
+      "hyper": 0
+    },
+    "friedman": {
+      "statistic": null,
+      "p_value": null,
+      "methods_differ": null,
+      "note": "not applicable: Friedman needs three or more methods"
+    },
+    "pairwise": [
+      {
+        "a": "anneal",
+        "b": "hyper",
+        "p_value": 0.015044927597045898,
+        "median_difference": -1.545339746322146,
+        "lower_gap": "anneal",
+        "holm_p_value": 0.015044927597045898,
+        "significant": true
+      }
+    ],
+    "by_size": {
+      "10": {
+        "anneal": 12.493662875144473,
+        "hyper": 15.451115637427243
+      },
+      "20": {
+        "anneal": 14.455022142706115,
+        "hyper": 17.710335692171654
+      },
+      "30": {
+        "anneal": 14.418396474864881,
+        "hyper": 14.40479662947627
+      }
+    },
+    "by_family": {
+      "highcost_H3": {
+        "anneal": 7.6175446659396755,
+        "hyper": 8.69730044382586
+      },
+      "highcost_H6": {
+        "anneal": 11.665488518777215,
+        "hyper": 10.895289740349122
+      },
+      "lowcost_H3": {
+        "anneal": 15.41191577358542,
+        "hyper": 21.440428598206207
+      },
+      "lowcost_H6": {
+        "anneal": 20.461159698651652,
+        "hyper": 22.388645163052363
+      }
+    },
+    "mean_seconds": {
+      "anneal": 5.236548669512962,
+      "hyper": 5.159172977777619
+    }
+  },
+  "reliability": {
+    "curve": [
+      {
+        "safety_periods": 0.0,
+        "planned_cost": 10153.439749256138,
+        "realised_cost": 21558.22206114603,
+        "stockout_rate": 0.2168316615226337,
+        "short_drop_rate": 0.27076247427983535
+      },
+      {
+        "safety_periods": 0.25,
+        "planned_cost": 13582.493061327403,
+        "realised_cost": 15742.311530629207,
+        "stockout_rate": 0.03910648148148144,
+        "short_drop_rate": 0.16359683641975306
+      },
+      {
+        "safety_periods": 0.5,
+        "planned_cost": 13602.646793591555,
+        "realised_cost": 15116.002258852206,
+        "stockout_rate": 0.02805671296296293,
+        "short_drop_rate": 0.16615252057613164
+      },
+      {
+        "safety_periods": 1.0,
+        "planned_cost": 13950.976689261724,
+        "realised_cost": 14746.158002413691,
+        "stockout_rate": 0.015456404320987634,
+        "short_drop_rate": 0.227966049382716
+      }
+    ],
+    "deterministic_cost": {
+      "0.0": 10153.43974925614,
+      "0.25": 13582.493061327405,
+      "0.5": 13602.646793591555,
+      "1.0": 13950.976689261726
+    },
+    "benchmark_plan": {
+      "safety_periods": 0.0,
+      "planned_cost": 10153.439749256138,
+      "realised_cost": 21558.22206114603,
+      "stockout_rate": 0.2168316615226337
+    },
+    "best_in_practice": {
+      "safety_periods": 1.0,
+      "planned_cost": 13950.976689261724,
+      "realised_cost": 14746.158002413691,
+      "stockout_rate": 0.015456404320987634
+    },
+    "paper_cost_increase_pct": 37.40148199809627,
+    "real_cost_change_pct": -31.598450184858198,
+    "by_spread": [
+      {
+        "spread": 0.0,
+        "safety_periods": 0.0,
+        "realised_cost": 10153.43974925614,
+        "stockout_rate": 0.0
+      },
+      {
+        "spread": 0.0,
+        "safety_periods": 0.25,
+        "realised_cost": 13582.493061327405,
+        "stockout_rate": 0.0
+      },
+      {
+        "spread": 0.0,
+        "safety_periods": 0.5,
+        "realised_cost": 13602.646793591555,
+        "stockout_rate": 0.0
+      },
+      {
+        "spread": 0.0,
+        "safety_periods": 1.0,
+        "realised_cost": 13950.976689261726,
+        "stockout_rate": 0.0
+      },
+      {
+        "spread": 0.1,
+        "safety_periods": 0.0,
+        "realised_cost": 21399.40723422206,
+        "stockout_rate": 0.2142480709876543
+      },
+      {
+        "spread": 0.1,
+        "safety_periods": 0.25,
+        "realised_cost": 13929.111031254719,
+        "stockout_rate": 0.005823688271604897
+      },
+      {
+        "spread": 0.1,
+        "safety_periods": 0.5,
+        "realised_cost": 13624.075025898535,
+        "stockout_rate": 0.0006338734567900924
+      },
+      {
+        "spread": 0.1,
+        "safety_periods": 1.0,
+        "realised_cost": 13907.875821809845,
+        "stockout_rate": 4.6296296296296296e-06
+      },
+      {
+        "spread": 0.25,
+        "safety_periods": 0.0,
+        "realised_cost": 21491.21614656239,
+        "stockout_rate": 0.21549151234567898
+      },
+      {
+        "spread": 0.25,
+        "safety_periods": 0.25,
+        "realised_cost": 15753.167828738056,
+        "stockout_rate": 0.038870370370370326
+      },
+      {
+        "spread": 0.25,
+        "safety_periods": 0.5,
+        "realised_cost": 14929.99498454614,
+        "stockout_rate": 0.024085648148148113
+      },
+      {
+        "spread": 0.25,
+        "safety_periods": 1.0,
+        "realised_cost": 14340.438968206603,
+        "stockout_rate": 0.007819830246913552
+      },
+      {
+        "spread": 0.4,
+        "safety_periods": 0.0,
+        "realised_cost": 21784.04280265364,
+        "stockout_rate": 0.22075540123456786
+      },
+      {
+        "spread": 0.4,
+        "safety_periods": 0.25,
+        "realised_cost": 17544.655731894847,
+        "stockout_rate": 0.07262538580246909
+      },
+      {
+        "spread": 0.4,
+        "safety_periods": 0.5,
+        "realised_cost": 16793.93676611194,
+        "stockout_rate": 0.05945061728395059
+      },
+      {
+        "spread": 0.4,
+        "safety_periods": 1.0,
+        "realised_cost": 15990.159217224622,
+        "stockout_rate": 0.03854475308641972
+      }
+    ]
+  },
+  "heuristics": {
+    "accepted_share": {
+      "anneal": {
+        "two_opt": 0.42411429140267193,
+        "ruin_customer": 0.20633242078466343,
+        "resize_quantity": 0.17359205622148746,
+        "split_route": 0.07761985867851338,
+        "move_visit": 0.06615031455676833,
+        "swap_between_vehicles": 0.02931107190795479,
+        "insert_visit": 0.009579302402995338,
+        "shift_quantity": 0.00797085494564825,
+        "remove_visit": 0.005329829099296696,
+        "repair_stockout": 0.0
+      },
+      "hyper": {
+        "two_opt": 0.5626686325228782,
+        "ruin_customer": 0.19158587343034114,
+        "resize_quantity": 0.15854809605368955,
+        "move_visit": 0.056271484004217644,
+        "split_route": 0.02226917218155504,
+        "swap_between_vehicles": 0.0031034254557331296,
+        "shift_quantity": 0.0025426731491839873,
+        "insert_visit": 0.0018726946304240542,
+        "remove_visit": 0.0011379485719768543,
+        "repair_stockout": 0.0
+      }
+    },
+    "most_used": {
+      "anneal": "two_opt",
+      "hyper": "two_opt"
+    },
+    "spread_of_reliance": {
+      "anneal": 0.42411429140267193,
+      "hyper": 0.5626686325228782
+    }
+  }
+}
